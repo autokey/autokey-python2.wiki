@@ -1,6 +1,6 @@
-### AutoKey: What it IS and What it Does
+## AutoKey: What it IS and What it Does
 
-# Glossary of AutoKey Terms
+### Glossary of AutoKey Terms
 We are including the glossary of AutoKey terms at the beginning of the users manual because understanding our definitions of the terms, as they apply to AutoKey, will make understanding the AutoKey much easier.
 
 * The AutoKey icon is the letter "A" that appears in the notification area or system tray when AutoKey is started. Clicking on the icon opens a pop-up menu that gives you access to AutoKey's features. The icon can be changed--either by an icon theme or in the preferences menu.
@@ -12,7 +12,7 @@ We are including the glossary of AutoKey terms at the beginning of the users man
 * A "phrase" is a text string or block of text. Phrases can include one or more scripts and their output can add content to the text (ex: current time) or modify it in other ways (ex: position, format, footnotes, etc.).
 * "Folders" are displayed in the left column of the main window. They can contain sub-folders, scripts and phrases. You can add sub-folders or create new folders as needed.
 
-# Why Would You Use AutoKey And What Does It Do For You?
+### Why Would You Use AutoKey And What Does It Do For You?
 AutoKey can be a huge time saver, energy saver and productivity booster and can also reduce the stress on your arms and hands.
 
 **Some examples:**
@@ -27,7 +27,7 @@ AutoKey works across all applications. Any phrase, script or abbreviation can be
 
 AutoKey is very useful if you write or edit business documents, novels, documentation, articles, web blogs, programs or fill out a lot of forms.
 
-# What Is AutoKey and How Does It Work?
+### What Is AutoKey and How Does It Work?
 It is a trigger or selection activated, automation utility program for Linux and X11. When a trigger is detected by !Autokey, one of three things can happen; a script is activated, text is inserted at the cursor position or a pop-up menu is displayed allowing a script or phrase to be activated by selecting it.
 
 AutoKey scripts can literally do almost anything that can be coded as a Python program. Python scripts are user created and can be shared between users. AutoKey includes a range of sample Python scripts, and there are countless Python scripting resources on-line for learning how to write scripts.
