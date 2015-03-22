@@ -16,16 +16,12 @@ Next press the tab key to get to the big dialog window to enter the contents of 
 
 In this example, we'll set the "Match phrase case to typed abbreviation" - this option and "Ignore case of typed abbreviation" work in concert to let your abbreviation expand with case sensitivity:
 
-<table>
-<thead>
-<tr><th>Abbreviation</th><th>You See</th></tr>
-</thead>
-<tbody>
-<tr><td>tp</td><td>the patient</td></tr>
-<tr><td>Tp</td><td>The patient</td></tr>
-<tr><td>TP</td><td>THE PATIENT</td></tr>
-</tbody>
-</table>
+| **Abbreviation** | **You See** |
+|:-----------------|:------------|
+| tp               | the patient |
+| Tp               | The patient |
+| TP               | THE PATIENT |
+
 Click "OK" or type Alt to accept the abbreviation settings. One last step - click "Save" or Control + S to save the changes to the phrase.
 
 Now, if you type the abbreviation you created in any document or window, it will be replaced with the phrase contents you created.
