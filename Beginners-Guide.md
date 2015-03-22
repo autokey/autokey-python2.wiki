@@ -10,9 +10,9 @@ File > Create > New Top-level Folder. You can choose to create the new folder an
 
 Now that we have a new folder, we can start adding abbreviations.
 
-Ensure you have the folder you want the phrase created in selected, then press Ctrl + N or use the menu or the right-click menu. The main menu option is File > Create > New Phrase. Enter a name for your phrase and click OK.
+Ensure you have the folder you want the phrase created in selected, then press `Ctrl + N` or use the menu or the right-click menu. The main menu option is File > Create > New Phrase. Enter a name for your phrase and click OK.
 
-Next press the tab key to get to the big dialog window to enter the contents of your phrase. Once the phrase is entered press Ctrl + Tab to navigate via keyboard or click on the "Set" button for "Abbreviation". This will bring up a "Set Abbreviation" dialog - this is where you set the actual abbreviation for the phrase. Leave the "Trigger on" to "Default." Make sure you leave "Remove typed abbreviation" checked, unless you want to leave the abbreviation in the document for some reason.
+Next press the tab key to get to the big dialog window to enter the contents of your phrase. Once the phrase is entered press `Ctrl + Tab` to navigate via keyboard or click on the "Set" button for "Abbreviation". This will bring up a "Set Abbreviation" dialog - this is where you set the actual abbreviation for the phrase. Leave the "Trigger on" to "Default." Make sure you leave "Remove typed abbreviation" checked, unless you want to leave the abbreviation in the document for some reason.
 
 In this example, we'll set the "Match phrase case to typed abbreviation" - this option and "Ignore case of typed abbreviation" work in concert to let your abbreviation expand with case sensitivity:
 
