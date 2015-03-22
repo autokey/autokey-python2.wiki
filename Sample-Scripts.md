@@ -9,7 +9,7 @@ For specific details on the custom functions available to AutoKey scripts, see t
 ### Display Active Window Information ###
 Displays the information of the active window after 2 seconds
 
-```
+```python
 import time
 time.sleep(2)
 winTitle = window.get_active_title()
@@ -22,7 +22,7 @@ dialog.info_dialog("Window information",
 
 This script uses the simplified system.exec\_command() function to execute the Unix `date` program, get the output, and send it via keyboard output
 
-```
+```python
 output = system.exec_command("date")
 keyboard.send_keys(output)
 ```
@@ -31,7 +31,7 @@ keyboard.send_keys(output)
 
 This script shows a simple list menu, grabs the chosen option and sends it via keyboard output.
 
-```
+```python
 choices = ["something", "something else", "a third thing"]
 
 retCode, choice = dialog.list_menu(choices)
@@ -43,7 +43,7 @@ if retCode == 0:
 
 This script grabs the current mouse selection, then erases it, and inserts it again as part of a phrase.
 
-```
+```python
 text = clipboard.get_selection()
 keyboard.send_key("<delete>")
 keyboard.send_keys("The text %s was here previously" % text)
@@ -53,7 +53,7 @@ keyboard.send_keys("The text %s was here previously" % text)
 
 This script demonstrates 'remembering' a value in the store between separate invocations of the script.
 
-```
+```python
 if not store.has_key("runs"):
     # Create the value on the first run of the script
     store.set_value("runs", 1)
@@ -69,7 +69,7 @@ keyboard.send_keys("I've been run %d times!" % store.get_value("runs"))
 
 This script creates a new phrase with an associated abbreviation from the current contents of the X mouse selection (although you could easily change it to use the clipboard instead by using clipboard.get\_clipboard()).
 
-```
+```python
 import time
 time.sleep(0.25)
 # The sleep seems to be necessary to avoid lockups
@@ -88,7 +88,7 @@ if retCode == 0:
 
 This is similar to the above script, but just creates the phrase without an abbreviation.
 
-```
+```python
 import time
 time.sleep(0.25)
 # The sleep seems to be necessary to avoid lockups
