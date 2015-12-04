@@ -8,7 +8,7 @@ what it did,
 
 what you expected it to do,
 
-*and*
+**and**
 
 providing us with a trace log and a description of:
 
@@ -40,4 +40,4 @@ It will probably show you what is wrong.
 
 If it doesn't make sense or you have further questions, copy and paste the log output from the terminal window into a post to our list https://groups.google.com/forum/?hl=en#!forum/autokey-users and we'll take a look at it.
 
-You can also use this information to add an issue or document an existing issue.
+You can also use this information to create a new issue or document an existing one.
