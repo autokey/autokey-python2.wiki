@@ -5,12 +5,16 @@ the developers to work with.
 
 0) Backup everything in $HOME/.config/autokey to somewhere out of the
 way in case anything gets damaged and needs to be restored
+
 1) sudo apt-get install git
+
 2) Create a directory (anywhere you want it) for the source code and
 change into it. For example:
 mkdir ~/installs/autokey
 cd ~/installs/autokey
+
 3) git-clone https://github.com/autokey/autokey
+
 4) From the INSTALL file:
 The full application can be installed using the setup script:
 python setup.py install
@@ -37,8 +41,10 @@ so we know the latest version did get installed.
 This will only work if you went the dpkg route in the steps above.
 
 6) Make sure autokey is not running and then run it from a terminal
+
 7) Make sure everything works (or is broken) just like it was before you
 started.
+
 We need to know that everything is OK before making any changes.
 
 Now we have a "working" base system.
