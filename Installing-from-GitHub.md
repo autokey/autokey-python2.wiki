@@ -1,0 +1,44 @@
+You may want to consider upgrading to the latest version of AutoKey.
+It may not directly affect your current issue, but fixes, if any,
+will be applied to that version and your trace log will be easier for
+the developers to work with.
+
+0) Backup everything in $HOME/.config/autokey to somewhere out of the
+way in case anything gets damaged and needs to be restored
+1) sudo apt-get install git
+2) Create a directory (anywhere you want it) for the source code and
+change into it. For example:
+mkdir ~/installs/autokey
+cd ~/installs/autokey
+3) git-clone https://github.com/autokey/autokey
+4) From the INSTALL file:
+The full application can be installed using the setup script:
+python setup.py install
+
+Alternatively, you can build Debian packages using the following command:
+
+dpkg-buildpackage -us -uc
+cd ../
+
+Then to install the GTK version:
+sudo dpkg -i autokey-gtk_<version>.deb autokey-common_<version>.deb
+
+Or the Qt version:
+sudo dpkg -i autokey-qt_<version>.deb autokey-common_<version>.deb
+
+I went with the dpkg method instead of just the setup method.
+
+5) Run
+dpkg -s autokey-common | grep Version
+This should output:
+Version: 0.90.4-1
+
+so we know the latest version did get installed.
+This will only work if you went the dpkg route in the steps above.
+
+6) Make sure autokey is not running and then run it from a terminal
+7) Make sure everything works (or is broken) just like it was before you
+started.
+We need to know that everything is OK before making any changes.
+
+Now we have a "working" base system.
