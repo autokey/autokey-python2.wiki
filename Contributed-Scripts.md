@@ -423,3 +423,24 @@ keyboard.send_keys("<tab>")
 keyboard.send_keys("Strong's Concordance HEBREW %s" % selection)
 keyboard.send_keys("<enter>")
 ```
+
+### Function to Type Text Slowly ###
+
+**type_slow()**:
+```
+# Filename: typing_aids.py
+
+import time
+import scripting
+
+## Type a string character by character
+##   from within AutoKey
+##   with a small delay between characters
+def type_slow(string, delay=0.1):
+  if delay < 0:
+    delay = 0
+
+  for c in string:
+    scripting.keyboard.send_key(c)
+    time.sleep(delay)
+```
