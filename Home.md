@@ -27,6 +27,6 @@ There is also an nice tutorial available on [YouTube](http://www.youtube.com/wat
 If you're stuck and need some help, visit the [AutoKey Users](http://groups.google.com/group/autokey-users) group.
 
 ### Support Us ###
-Donations of any size are welcomed - you can donate via [Paypal] (under construction)
+Donations of any size are welcomed - you can donate via Paypal - as soon as I figure out how to put a link here.
 
 Bugs and feature requests may be logged in the the issue tracker on this site.
