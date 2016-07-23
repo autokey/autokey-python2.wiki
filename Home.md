@@ -27,6 +27,11 @@ There is also an nice tutorial available on [YouTube](http://www.youtube.com/wat
 If you're stuck and need some help, visit the [AutoKey Users](http://groups.google.com/group/autokey-users) group.
 
 ### Support Us ###
-Donations of any size are welcomed - you can donate via [Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=L333CPRZ6J8JC)
+Donations of any size are welcomed - you can donate via [Paypal]<script src="paypal-button.min.js?merchant=josephj@main.nc.us"
+    data-button="donate"
+    data-name="AutoKey"
+    data-amount="1.00"
+    async
+></script>
 
 Bugs and feature requests may be logged in the the issue tracker on this site.
