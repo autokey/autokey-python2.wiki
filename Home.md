@@ -1,11 +1,11 @@
 AutoKey is a desktop automation utility for Linux and X11. It allows you to manage collection of scripts and phrases, and assign abbreviations and hotkeys to these. This allows you to execute a script or insert text on demand in whatever program you are using.
 
-AutoKey features a subset of the capabilities of the popular Windows-based [AutoHotkey](http://www.autohotkey.com), but is not intended as a full replacement. For a Linux-based implementation of AutoHotkey, see [IronAHK](http://github.com/polyethene/IronAHK). AutoKey's GUI features a number of concepts and features inspired by the Windows program [PhraseExpress](http://www.phraseexpress.com).
+AutoKey features a subset of the capabilities of the popular Windows-based [AutoHotkey](http://www.autohotkey.com), but is not intended as a full replacement. AutoKey's GUI features a number of concepts and features inspired by the Windows program [PhraseExpress](http://www.phraseexpress.com).
 
 ### Project Status ###
 AutoKey has now reached v0.90.4-1.
 
-We are actively looking for maintainers to fix minor bugs, develop enhancements, and help with packaging
+We are actively looking for maintainers to fix minor bugs, develop enhancements, improve documentation, and help with packaging
 
 ### Features ###
   * Python scripting engine allows you to automate virtually any task that can be accomplished via the keyboard and/or mouse
