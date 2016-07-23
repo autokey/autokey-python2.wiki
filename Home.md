@@ -3,7 +3,9 @@ AutoKey is a desktop automation utility for Linux and X11. It allows you to mana
 AutoKey features a subset of the capabilities of the popular Windows-based [AutoHotkey](http://www.autohotkey.com), but is not intended as a full replacement. For a Linux-based implementation of AutoHotkey, see [IronAHK](http://github.com/polyethene/IronAHK). AutoKey's GUI features a number of concepts and features inspired by the Windows program [PhraseExpress](http://www.phraseexpress.com).
 
 ### Project Status ###
-AutoKey has now reached v0.90 and is (from the point of view of the developer) feature complete. It is built using current toolkits (GTK3 and QT4) so should be reasonably future-proof. We are actively looking for maintainers to assist with fixing minor bugs. At this stage no new feature work is planned, but patches may be considered.
+AutoKey has now reached v0.90.4-1.
+
+We are actively looking for maintainers to fix minor bugs, develop enhancements, and help with packaging
 
 ### Features ###
   * Python scripting engine allows you to automate virtually any task that can be accomplished via the keyboard and/or mouse
@@ -16,7 +18,7 @@ AutoKey has now reached v0.90 and is (from the point of view of the developer) f
 
 ### Getting it ###
 
-Source archives are available on the [downloads page](http://code.google.com/p/autokey/downloads/list). Users of Debian/Ubuntu can follow the instructions to add the [PPA](http://launchpad.net/~cdekter/+archive/ppa). .deb package files can also be downloaded directly from the PPA for installation on other distributions that provide dpkg or a similar program.
+Source archives are available on this site.
 
 ### Getting Started ###
 Hopefully, AutoKey's UI should be easy enough for everyone up to and including beginners to understand. You can read the BeginnersGuide, or follow this excellent [tutorial](http://saravananthirumuruganathan.wordpress.com/2010/04/14/autokey-linux-utility-for-text-substitution-hotkeys-and-desktop-automation/) For examples on how to use the scripting feature, see the SampleScripts wiki page.
