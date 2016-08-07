@@ -10,6 +10,7 @@ way in case anything gets damaged and needs to be restored
 
 2) Create a directory (anywhere you want it) for the source code and
 change into it. For example:
+
     mkdir ~/installs/autokey
     cd ~/installs/autokey
 
