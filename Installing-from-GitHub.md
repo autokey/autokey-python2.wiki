@@ -14,7 +14,7 @@ change into it. For example:
     mkdir ~/installs/autokey
     cd ~/installs/autokey
 
-3) git-clone https://github.com/autokey/autokey
+3) git clone https://github.com/autokey/autokey
 
 4) From the INSTALL file:
 The full application can be installed using the setup script:
