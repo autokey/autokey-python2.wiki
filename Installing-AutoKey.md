@@ -42,8 +42,8 @@ The following commands only work if you are using Lucid (10.04) or a later versi
 Each command must be entered separately into a terminal and then the Enter key must be pressed to run it.
 
 This command makes the PPA available to to your package management system.
-
-`sudo add-apt-repository ppa:cdekter/ppa`
+* 'repository ppa:cdekter/ppa' is no longer active.
+<s>`sudo add-apt-repository ppa:cdekter/ppa`</s>
 
 The next command downloads the list of currently available software for all of the software packages available from the repositories you have configured, including AutoKey's.  This might take a few minutes to finish.
 
