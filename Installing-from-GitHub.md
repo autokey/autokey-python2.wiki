@@ -6,7 +6,9 @@ the developers to work with.
 0) Backup everything in $HOME/.config/autokey to somewhere out of the
 way in case anything gets damaged and needs to be restored
 
-1) sudo apt-get install git
+1) Install git if it's not already installed
+
+    sudo apt-get install git
 
 2) Create a directory (anywhere you want it) for the source code and
 change into it. For example:
@@ -14,7 +16,9 @@ change into it. For example:
     mkdir ~/installs/autokey
     cd ~/installs/autokey
 
-3)    git clone https://github.com/autokey/autokey
+3) Clone the code from GitHub onto your local drive
+
+    git clone https://github.com/autokey/autokey
 
 4) From the INSTALL file:
 
@@ -22,6 +26,8 @@ The full application can be installed using the setup script:
     python setup.py install
 
 Change directories into the autokey directory created by git clone before running it.
+
+    cd autokey
 
 It appears that running setup.py does not install the dependencies AutoKey needs to run.  You will have to do that manually.
 
@@ -45,16 +51,21 @@ Alternatively, you can build Debian packages using the following command:
     cd ../
 
 Then to install the GTK version:
+
     sudo dpkg -i autokey-gtk_<version>.deb autokey-common_<version>.deb
 
 Or the Qt version:
+
     sudo dpkg -i autokey-qt_<version>.deb autokey-common_<version>.deb
 
 I went with the dpkg method instead of just the setup method.
 
-5) Run
+5) Check the installed version of AutoKey
+
     dpkg -s autokey-common | grep Version
+
 This should output:
+
     Version: 0.90.4-1
 
 so we know the latest version did get installed.
