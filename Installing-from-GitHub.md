@@ -14,12 +14,12 @@ change into it. For example:
     mkdir ~/installs/autokey
     cd ~/installs/autokey
 
-3) git clone https://github.com/autokey/autokey
+3)    git clone https://github.com/autokey/autokey
 
 4) From the INSTALL file:
 
 The full application can be installed using the setup script:
-python setup.py install
+    python setup.py install
 
 Change directories into the autokey directory created by git clone before running it.
 
@@ -41,21 +41,21 @@ This is a tentative list of packages you may need to manually install:
 
 Alternatively, you can build Debian packages using the following command:
 
-dpkg-buildpackage -us -uc
-cd ../
+    dpkg-buildpackage -us -uc
+    cd ../
 
 Then to install the GTK version:
-sudo dpkg -i autokey-gtk_<version>.deb autokey-common_<version>.deb
+    sudo dpkg -i autokey-gtk_<version>.deb autokey-common_<version>.deb
 
 Or the Qt version:
-sudo dpkg -i autokey-qt_<version>.deb autokey-common_<version>.deb
+    sudo dpkg -i autokey-qt_<version>.deb autokey-common_<version>.deb
 
 I went with the dpkg method instead of just the setup method.
 
 5) Run
-dpkg -s autokey-common | grep Version
+    dpkg -s autokey-common | grep Version
 This should output:
-Version: 0.90.4-1
+    Version: 0.90.4-1
 
 so we know the latest version did get installed.
 This will only work if you went the dpkg route in the steps above.
