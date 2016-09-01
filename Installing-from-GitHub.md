@@ -31,7 +31,7 @@ Change directories into the autokey directory created by git clone before runnin
 
 It appears that running setup.py does not install the dependencies AutoKey needs to run.  You will have to do that manually.
 
-This is a tentative list of packages you may need to manually install:
+This is a tentative list of packages you may need to manually install (for the autokey-qt version):
 
     python-dbus
     python-qt4
