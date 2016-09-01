@@ -27,18 +27,17 @@ It appears that running setup.py does not install the dependencies AutoKey needs
 
 This is a tentative list of packages you may need to manually install:
 
-python-dbus
-python-qt4
-python-dbus-dev
-python-qt4-dev
-python-qt4-dbus
-python-kde4 > OK
-python-xlib  > OK
-python-pyinotify
-pyqt4.qsci-dev
-python3-pyqt4.qsci
-python-qscintilla2
-python-appindicator
+    python-dbus
+    python-qt4
+    python-dbus-dev
+    python-qt4-dev
+    python-qt4-dbus
+    python-kde4
+    python-xlib
+    python-pyinotify
+    pyqt4.qsci-dev
+    python-qscintilla2
+    python-appindicator
 
 Alternatively, you can build Debian packages using the following command:
 
