@@ -19,63 +19,63 @@ Note that most of the time either method of automatic installation from a reposi
 
 There are two different repositories to choose from:
 
-## The Ubuntu Repositories
+<s>## The Ubuntu Repositories</s>
 
-Since AutoKey is already available in the Ubuntu repositories, you can use any of the software installation programs that came with your version of Ubuntu to install AutoKey—the same way you install standard Ubuntu packages.  Examples of software installation programs are: Synaptic, Adept, Ubuntu Software Center, apt or any other Ubuntu installation program that you prefer.
+<s>Since AutoKey is already available in the Ubuntu repositories, you can use any of the software installation programs that came with your version of Ubuntu to install AutoKey—the same way you install standard Ubuntu packages.  Examples of software installation programs are: Synaptic, Adept, Ubuntu Software Center, apt or any other Ubuntu installation program that you prefer.</s>
 
-## Using AutoKey's PPA
+<s>## Using AutoKey's PPA</s>
 
-If you are new to Ubuntu, I am sure you are wondering what a PPA is.  PPA stands for _Personal Package Archive_ and is a way for individuals who have created programs for Ubuntu to create and maintain a repository that the software installation programs in Ubuntu can use to install them.  This allows you to install their packages in the same way you install standard Ubuntu packages as well as automatically receive update notices.  They are not checked or monitored by the creators of Ubuntu and they are not responsible for any problems—nor do they want to hear about them.  You install software from PPAs at your own risk.
+<s>If you are new to Ubuntu, I am sure you are wondering what a PPA is.  PPA stands for _Personal Package Archive_ and is a way for individuals who have created programs for Ubuntu to create and maintain a repository that the software installation programs in Ubuntu can use to install them.  This allows you to install their packages in the same way you install standard Ubuntu packages as well as automatically receive update notices.  They are not checked or monitored by the creators of Ubuntu and they are not responsible for any problems—nor do they want to hear about them.  You install software from PPAs at your own risk.</s>
 
-Using [AutoKey's PPA](https://launchpad.net/~cdekter/+archive/ppa/+index#) is the best way to keep AutoKey updated.  To use the PPA, you have to add it to your system's repository list.  This can be done using the command line in a terminal (which probably seems intimidating, but is actually the easiest) or using your favorite Ubuntu software installer.
+<s>Using [AutoKey's PPA](https://launchpad.net/~cdekter/+archive/ppa/+index#) is the best way to keep AutoKey updated.  To use the PPA, you have to add it to your system's repository list.  This can be done using the command line in a terminal (which probably seems intimidating, but is actually the easiest) or using your favorite Ubuntu software installer.</s>
 
-Both methods are described under the heading "Adding this PPA to your system" on AutoKey's PPA page.
+<s>Both methods are described under the heading "Adding this PPA to your system" on AutoKey's PPA page.</s>
 
-### Using the Command Line to Add the Repository:
+<s>### Using the Command Line to Add the Repository:</s>
 
-The link [Read about installing](https://launchpad.net/+help/soyuz/ppa-sources-list.html) describes how to use the command line in a terminal to add the repository and the software key.  Most problems you will have using this method will be from typos or not specifying your version of Ubuntu correctly.
+<s>The link [Read about installing](https://launchpad.net/+help/soyuz/ppa-sources-list.html) describes how to use the command line in a terminal to add the repository and the software key.  Most problems you will have using this method will be from typos or not specifying your version of Ubuntu correctly.</s>
 
-NOTE: Before you use the instructions below, make sure you close any software installation program that may be running—or you will get an error message.  To avoid errors, only one program at a time is allowed to use the repository.
+<s>NOTE: Before you use the instructions below, make sure you close any software installation program that may be running—or you will get an error message.  To avoid errors, only one program at a time is allowed to use the repository.</s>
 
-The following commands only work if you are using Lucid (10.04) or a later version of Ubuntu.
+<s>The following commands only work if you are using Lucid (10.04) or a later version of Ubuntu.</s>
 
-Each command must be entered separately into a terminal and then the Enter key must be pressed to run it.
+<s>Each command must be entered separately into a terminal and then the Enter key must be pressed to run it.</s>
 
-This command makes the PPA available to to your package management system.
-* 'repository ppa:cdekter/ppa' is no longer active.  
+((*((*repository ppa:cdekter/ppa is no longer active.*))*))
+
 <s>`sudo add-apt-repository ppa:cdekter/ppa`</s>
 
-The next command downloads the list of currently available software for all of the software packages available from the repositories you have configured, including AutoKey's.  This might take a few minutes to finish.
+<s>The next command downloads the list of currently available software for all of the software packages available from the repositories you have configured, including AutoKey's.  This might take a few minutes to finish.</s>
 
-`sudo apt-get update`
+<s>`sudo apt-get update`</s>
 
-Once this is done, your favorite software installation program "should" automatically be able to see and use the updates.  If it does not, then use the _Reload/Update Package Information_ icon or menu selection in your software installation program.
+<s>Once this is done, your favorite software installation program "should" automatically be able to see and use the updates.  If it does not, then use the _Reload/Update Package Information_ icon or menu selection in your software installation program.</s>
 
-If you are using an earlier version of Ubuntu, the instructions for earlier versions are on the PPA page as well.
+<s>If you are using an earlier version of Ubuntu, the instructions for earlier versions are on the PPA page as well.</s>
 
-### Using Your Favorite Installation Program
+<s>### Using Your Favorite Installation Program</s>
 
-If you want to use your favorite software installer, on the  [PPA page](https://launchpad.net/~cdekter/+archive/ppa/+index#), the instructions are under the sub-heading "_Technical details about this PPA_".  Just click on the arrow to the left of the heading and the instructions will appear.  Be sure to select your version in the text box to the right of the sub-heading _"Display sources.list entries for:"_.  The entries for the version you selected will appear in the box below.
+<s>If you want to use your favorite software installer, on the  [PPA page](https://launchpad.net/~cdekter/+archive/ppa/+index#), the instructions are under the sub-heading "_Technical details about this PPA_".  Just click on the arrow to the left of the heading and the instructions will appear.  Be sure to select your version in the text box to the right of the sub-heading _"Display sources.list entries for:"_.  The entries for the version you selected will appear in the box below.</s>
 
-Since each of the different software installation programs you might be using will have a different method of adding a repository, you will have to figure out how to use your personal preference by reading its documentation or man page.
+<s>Since each of the different software installation programs you might be using will have a different method of adding a repository, you will have to figure out how to use your personal preference by reading its documentation or man page.</s>
 
-## Other Linux versions
+<s>## Other Linux versions</s>
 
-For all Linux versions that **do not** include AutoKey in their packaging system, you will have to build a package from source.  The latest source code can be found [here](http://code.google.com/p/autokey/downloads/list).
+<s>For</s> All Linux versions <s>that **do not** include AutoKey in their packaging system, you will have to build a package from source.</s>  The latest source code can be found [here](https://github.com/autokey/autokey).
 
-Building from source will work on any Linux distro that has Python Distutils available (the setup infrastructure that AutoKey uses underneath `.deb` files, which are the files Ubuntu uses for its packaging system). This comes with the caveat that it will probably require some fiddling to get it working.  In most cases the .deb files for Ubuntu _probably_ will not work for other distros without modification since the paths inside the `.deb` file can and often do change from one distro to another and sometimes change between versions of the same distro.
+<s>Building from source will work on any Linux distro that has Python Distutils available (the setup infrastructure that AutoKey uses underneath `.deb` files, which are the files Ubuntu uses for its packaging system). This comes with the caveat that it will probably require some fiddling to get it working.  In most cases the .deb files for Ubuntu _probably_ will not work for other distros without modification since the paths inside the `.deb` file can and often do change from one distro to another and sometimes change between versions of the same distro.</s>
 
-If you build from source, the only way to be notified of any upgrades is to 'star' the project on the Google Code site which requires having a Google account. You will then be sent an email when a new version is uploaded.
+<s>If you build from source, the only way to be notified of any upgrades is to 'star' the project on the Google Code site which requires having a Google account. You will then be sent an email when a new version is uploaded.</s>
 
-Currently for Debian, Ubuntu, and many Ubuntu derivatives such as Linux Mint, running this command in the terminal will install AutoKey.  Or you can use the software installer of your choice:
+<s>Currently for Debian, Ubuntu, and many Ubuntu derivatives such as Linux Mint, running this command in the terminal will install AutoKey.  Or you can use the software installer of your choice:</s>
 
-`sudo apt-get install autokey`
+<s>`sudo apt-get install autokey`</s>
 
-If you get an error message indicating that the file was not found, then your distro does not provide a binary package for AutoKey.
+<s>If you get an error message indicating that the file was not found, then your distro does not provide a binary package for AutoKey.</s>
 
-Distros such as Arch Linux and Fedora (and possibly others that I do not know about) have provided binary packages for installing AutoKey in the past and hopefully will continue to do so.  Fedora is the only distro that I know of that has built `rpm` packages for AutoKey.
+<s>Distros such as Arch Linux and Fedora (and possibly others that I do not know about) have provided binary packages for installing AutoKey in the past and hopefully will continue to do so.  Fedora is the only distro that I know of that has built `rpm` packages for AutoKey.</s>
 
-If you know of any other Linux distro that provides AutoKey binary package files in their repository, please post that distro's name on the AutoKey forum and, if possible, a link to the information about the package.
+<s>If you know of any other Linux distro that provides AutoKey binary package files in their repository, please post that distro's name on the AutoKey forum and, if possible, a link to the information about the package.</s>
 
 ## Problems or Questions
 
