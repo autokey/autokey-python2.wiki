@@ -1,7 +1,13 @@
 ### What are the dependency packages for AutoKey?
 On Debian or Ubuntu you can get the dependencies by typing:
 
-`apt-get install python-gtk2 python-gtksourceview2 python-glade2 python-xlib python-notify python-pyinotify wmctrl`
+	`sudo apt-get install python-gtk2`
+	`sudo apt-get install python-gtksourceview2`
+	`sudo apt-get install python-glade2`
+	`sudo apt-get install python-xlib`
+	`sudo apt-get install python-notify`
+	`sudo apt-get install python-pyinotify`
+	`sudo apt-get install wmctrl`
 
 Note that if you installed AutoKey from a .deb or using apt-get, these dependencies will automatically be installed for you.
 
@@ -15,7 +21,7 @@ No. AutoKey's built-in Python scripting is arguably much more powerful than the 
 No. There are similar alternatives on Windows like [PhraseExpress](http://www.phraseexress.com) and [AutoHotKey](http://www.autohotkey.com/)
 
 ### Can I temporarily suspend/resume AutoKey?
-To toggle !Autokey from suspend/resume, use the hotkey which you have specified in Settings -> Advanced Settings -> Special Hotkeys->Use a hotkey to toggle expansions. Alternatively this can be controlled from the notification icon's popup menu.
+To toggle !Autokey from suspend/resume, use the hotkey which you have specified in Settings -> Advanced Settings -> Special Hotkeys->Use a hotkey to toggle expansions. Alternatively this can be controlled from the system tray Autokey popup menu.
 
 ### What are the trigger characters?
 The default trigger characters are dependent on your locale. They are any characters that are not normally considered part of a word. For English locales, these are characters like Enter (Return), Tab, Space and punctuation, among others.
