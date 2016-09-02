@@ -23,7 +23,7 @@ Source archives are available on this site.
 ### Getting Started ###
 Hopefully, AutoKey's UI should be easy enough for everyone up to and including beginners to understand. You can read the Beginners Guide, or follow this excellent [tutorial](http://saravananthirumuruganathan.wordpress.com/2010/04/14/autokey-linux-utility-for-text-substitution-hotkeys-and-desktop-automation/) For examples on how to use the scripting feature, see the Sample Scripts wiki page.
 
-There is also an nice tutorial available on [YouTube](http://www.youtube.com/watch?v=4KV_B6dBFHA).
+<s>There is also an nice tutorial available on [YouTube](http://www.youtube.com/watch?v=4KV_B6dBFHA).</s>
 
 ### Getting Help ###
 If you're stuck and need some help, visit the [AutoKey Users](http://groups.google.com/group/autokey-users) group.
