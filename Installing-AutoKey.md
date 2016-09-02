@@ -15,7 +15,7 @@ AutoKey can be installed from a repository, a deb package or built from source. 
 
 Using a repository to install AutoKey in Ubuntu is easy. When installed from a repository, AutoKey will be automatically installed—with all dependencies and kept up to date by your package manager.
 
-Note that most of the time either method of automatic installation from a repository described below will install the latest version—but not all of the time.  If you want to be sure that you are installing the latest version then compare the listed version [here](http://code.google.com/p/autokey/downloads/list), with the version offered from the repository sources described below.  If the version shown there is more recent (higher number) than the ones in your repositories—and you want the newer version—you will have to download it and build the package from source (see: _Installing AutoKey from source code_).
+Note that most of the time either method of automatic installation from a repository described below will install the latest version—but not all of the time.  If you want to be sure that you are installing the latest version then compare the listed version [here](https://github.com/autokey/autokey), with the version offered from the repository sources described below.  If the version shown there is more recent (higher number) than the ones in your repositories—and you want the newer version—you will have to download it and build the package from source (see: _Installing AutoKey from source code_).
 
 There are two different repositories to choose from:
 
