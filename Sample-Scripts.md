@@ -1,12 +1,12 @@
-# Introduction #
+## Introduction ##
 
 This page contains some very basic script examples to demonstrate the capabilities of AutoKey's scripting service.
 
 For specific details on the custom functions available to AutoKey scripts, see the [API reference](https://rawgit.com/autokey/autokey/master/doc/scripting/index.html).
 
-# Scripts #
+### Scripts ###
 
-### Display Active Window Information ###
+#### Display Active Window Information ####
 Displays the information of the active window after 2 seconds
 
 ```python
@@ -18,7 +18,7 @@ dialog.info_dialog("Window information",
           "Active window information:\\nTitle: '%s'\\nClass: '%s'" % (winTitle, winClass))
 ```
 
-### Insert Current Date/Time ###
+#### Insert Current Date/Time ####
 
 This script uses the simplified system.exec\_command() function to execute the Unix `date` program, get the output, and send it via keyboard output
 
@@ -27,7 +27,7 @@ output = system.exec_command("date")
 keyboard.send_keys(output)
 ```
 
-### List Menu ###
+#### List Menu ####
 
 This script shows a simple list menu, grabs the chosen option and sends it via keyboard output.
 
@@ -39,7 +39,7 @@ if retCode == 0:
     keyboard.send_keys("You chose " + choice)
 ```
 
-### X Selection ###
+#### X Selection ####
 
 This script grabs the current mouse selection, then erases it, and inserts it again as part of a phrase.
 
@@ -49,7 +49,7 @@ keyboard.send_key("<delete>")
 keyboard.send_keys("The text %s was here previously" % text)
 ```
 
-### Persistent Value ###
+#### Persistent Value ####
 
 This script demonstrates 'remembering' a value in the store between separate invocations of the script.
 
@@ -65,7 +65,7 @@ else:
 keyboard.send_keys("I've been run %d times!" % store.get_value("runs"))
 ```
 
-### Create new abbreviation ###
+#### Create new abbreviation ####
 
 This script creates a new phrase with an associated abbreviation from the current contents of the X mouse selection (although you could easily change it to use the clipboard instead by using clipboard.get\_clipboard()).
 
@@ -84,7 +84,7 @@ if retCode == 0:
     engine.create_abbreviation(folder, title, abbr, contents)
 ```
 
-### Create new phrase ###
+#### Create new phrase ####
 
 This is similar to the above script, but just creates the phrase without an abbreviation.
 
