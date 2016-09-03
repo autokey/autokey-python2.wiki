@@ -3,7 +3,8 @@ AutoKey is a desktop automation utility for Linux and X11. It allows you to mana
 AutoKey features a subset of the capabilities of the popular Windows-based [AutoHotkey](http://www.autohotkey.com), but is not intended as a full replacement. AutoKey's GUI features a number of concepts and features inspired by the Windows program [PhraseExpress](http://www.phraseexpress.com).
 
 ### Project Status ###
-AutoKey has now reached v 0.90.4.1
+
+**AutoKey has now reached v 0.90.4.1**
 
 We are actively looking for maintainers to fix minor bugs, develop enhancements, improve documentation, and help with packaging
 
