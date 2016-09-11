@@ -1,6 +1,6 @@
 # Before Filing An Issue
 
-When you first have a problem or an idea for an enhancement, you'll almost always get better and faster support by first posting on our [support list](https://groups.google.com/forum/#!forum/autokey-users).
+When you have a problem or an idea for an enhancement, you'll almost always get better and faster support by first posting on our [support list](https://groups.google.com/forum/#!forum/autokey-users).
 
 There are a number of users there who can help while there are only two of us here.
 
