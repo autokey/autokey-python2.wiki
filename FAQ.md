@@ -1,13 +1,13 @@
 ### What are the dependency packages for AutoKey?
 On Debian or Ubuntu you can get the dependencies by typing:
 
-	`sudo apt-get install python-gtk2`
-	`sudo apt-get install python-gtksourceview2`
-	`sudo apt-get install python-glade2`
-	`sudo apt-get install python-xlib`
-	`sudo apt-get install python-notify`
-	`sudo apt-get install python-pyinotify`
-	`sudo apt-get install wmctrl`
+	sudo apt-get install python-gtk2
+	sudo apt-get install python-gtksourceview2
+	sudo apt-get install python-glade2
+	sudo apt-get install python-xlib
+	sudo apt-get install python-notify
+	sudo apt-get install python-pyinotify
+	sudo apt-get install wmctrl
 
 Note that if you installed AutoKey from a .deb or using apt-get, these dependencies will automatically be installed for you.
 
@@ -27,4 +27,4 @@ To toggle !Autokey from suspend/resume, use the hotkey which you have specified 
 The default trigger characters are dependent on your locale. They are any characters that are not normally considered part of a word. For English locales, these are characters like Enter (Return), Tab, Space and punctuation, among others.
 
 ### Where is my configuration information stored? Can I move those to other machines?
-By default AutoKey stores your settings under ~/.config/autokey. You can of course create AutoKey folders anywhere you wish as well, using "Create New Top-Level Folder". Folders containing phrases and scripts can be freely copied between machines using your favourite file manager, or synchronised using a program such as Dropbox.
+By default AutoKey stores your settings under `~/.config/autokey`. You can of course create AutoKey folders anywhere you wish as well, using "Create New Top-Level Folder". Folders containing phrases and scripts can be freely copied between machines using your favourite file manager, or synchronised using a program such as Dropbox.
