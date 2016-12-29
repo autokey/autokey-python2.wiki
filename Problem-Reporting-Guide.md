@@ -17,6 +17,7 @@ your OS/version
 desktop manager/version
 
 AutoKey version
+
     Be sure to specify whether you're using autokey or autokey-py3 along with the version number.
 
 and anything else you think might be relevant.
