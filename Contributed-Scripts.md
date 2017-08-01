@@ -453,3 +453,18 @@ def type_slow(string, delay=0.1):
     scripting.keyboard.send_key(c)
     time.sleep(delay)
 ```
+
+### Use Chrome to Google ###
+
+**Author**: Tongjie Chen
+
+**Description:***
+This will use Google to search a question with just a hotkey, which I usually set as `<super> + g`.
+
+```python
+# Filename: to_google.py
+retCode, to_search = dialog.input_dialog(title='To Google', message='Enter your question', default='')
+## This will use a dialog to collect a string to Google, if cancel no action will happen
+if retCode == 0:
+    system.exec_command("chrome http://www.google.com/search?q="+ "'" + to_search + "'")
+```
