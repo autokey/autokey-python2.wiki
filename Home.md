@@ -8,9 +8,9 @@ AutoKey features a subset of the capabilities of the popular Windows-based [Auto
 
 This branch of AutoKey is no longer being developed.
 
-There is a new, improved version available at:
+There is a new, improved version available here:
 
-** [autokey-py3](https://github.com/guoci/autokey-py3) **
+**[autokey-py3](https://github.com/guoci/autokey-py3)**
 
 This version has an active developer, a lot of bug fixes, and is based on Python 3 which has greatly improved support for multibyte character sets. It features xautomation integration which allows you to search the screen for simple images and position the cursor to them to access fields that cannot easily be reached using keyboard input.
 
