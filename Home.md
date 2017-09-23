@@ -27,7 +27,8 @@ It also features xautomation integration which allows you to search the screen f
 
 ### Getting it ###
 
-Source archives are available on this site.
+Source archives for this branch are available on this site.
+For new installations,please use the newer [autokey-py3](https://github.com/guoci/autokey-py3) branch.
 
 ### Getting Started ###
 Hopefully, AutoKey's UI should be easy enough for everyone up to and including beginners to understand. You can read the Beginners Guide, or follow this excellent [tutorial](http://saravananthirumuruganathan.wordpress.com/2010/04/14/autokey-linux-utility-for-text-substitution-hotkeys-and-desktop-automation/) For examples on how to use the scripting feature, see the Sample Scripts wiki page.
