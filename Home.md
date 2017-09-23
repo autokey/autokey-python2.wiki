@@ -1,4 +1,4 @@
-AutoKey is a desktop automation utility for Linux and X11. It allows you to manage collection of scripts and phrases, and assign abbreviations and hotkeys to these. This allows you to execute a script or insert text on demand in whatever program you are using.
+AutoKey is a desktop automation utility for Linux and X11. It allows you to manage a collection of scripts and phrases, and assign abbreviations and hotkeys to these. This allows you to execute a script or insert text on demand in whatever program you are using.
 
 AutoKey features a subset of the capabilities of the popular Windows-based [AutoHotkey](http://www.autohotkey.com), but is not intended as a full replacement. AutoKey's GUI features a number of concepts and features inspired by the Windows program [PhraseExpress](http://www.phraseexpress.com).
 
@@ -28,7 +28,8 @@ It also features xautomation integration which allows you to search the screen f
 ### Getting it ###
 
 Source archives for this branch are available on this site.
-For new installations,please use the newer [autokey-py3](https://github.com/guoci/autokey-py3) branch.
+
+For new installations, please use the newer [autokey-py3](https://github.com/guoci/autokey-py3) branch.
 
 ### Getting Started ###
 Hopefully, AutoKey's UI should be easy enough for everyone up to and including beginners to understand. You can read the Beginners Guide, or follow this excellent [tutorial](http://saravananthirumuruganathan.wordpress.com/2010/04/14/autokey-linux-utility-for-text-substitution-hotkeys-and-desktop-automation/) For examples on how to use the scripting feature, see the Sample Scripts wiki page.
