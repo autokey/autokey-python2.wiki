@@ -4,7 +4,7 @@ AutoKey features a subset of the capabilities of the popular Windows-based [Auto
 
 ### Project Status ###
 
-**AutoKey has now reached v 0.90.4.1**
+**AutoKey has now reached v 0.91.1**
 
 This branch of AutoKey is no longer being developed.
 
@@ -12,7 +12,9 @@ There is a new, improved version available here:
 
 **[autokey-py3](https://github.com/guoci/autokey-py3)**
 
-This version has an active developer, a lot of bug fixes, and is based on Python 3 which has greatly improved support for multibyte character sets. It features xautomation integration which allows you to search the screen for simple images and position the cursor to them to access fields that cannot easily be reached using keyboard input.
+This version has an active developer, a lot of bug fixes, and is based on Python 3 which has greatly improved support for multibyte character sets.
+
+It also features xautomation integration which allows you to search the screen for simple images and position the cursor to them to access fields that cannot easily be reached using keyboard input.
 
 ### Features ###
   * Python scripting engine allows you to automate virtually any task that can be accomplished via the keyboard and/or mouse
@@ -29,8 +31,6 @@ Source archives are available on this site.
 
 ### Getting Started ###
 Hopefully, AutoKey's UI should be easy enough for everyone up to and including beginners to understand. You can read the Beginners Guide, or follow this excellent [tutorial](http://saravananthirumuruganathan.wordpress.com/2010/04/14/autokey-linux-utility-for-text-substitution-hotkeys-and-desktop-automation/) For examples on how to use the scripting feature, see the Sample Scripts wiki page.
-
-<s>There is also an nice (old) tutorial available on [YouTube](http://www.youtube.com/watch?v=4KV_B6dBFHA).</s>
 
 ### Getting Help ###
 Please visit us at the [AutoKey Users](http://groups.google.com/group/autokey-users) group.
