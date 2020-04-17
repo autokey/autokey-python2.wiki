@@ -2,7 +2,7 @@ How to document a problem with AutoKey including generating a trace
 
 When AutoKey does something unfortunate, document your problem by specifying:
 
-exactly what you did, *including* a copy of your macro or phrase,
+exactly what you did, *including* a copy of your script or phrase,
 
 what it did,
 
