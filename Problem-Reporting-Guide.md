@@ -22,17 +22,13 @@ and anything else you think might be relevant.
 
 Quit AutoKey if it is currently running.
 
-Start AutoKey from a terminal window.
+Start AutoKey from a terminal window:
+
+`autokey-gtk -l` or `autokey-qt -l`
+
+(Depending on which version of autokey you have installed. That's a lower case "ell".)
 
 Then, do the minimum required to recreate your issue and then stop AutoKey.
-
-autokey-gtk -l
-
-or
-
-autokey-qt -l
-
-depending on which version of autokey you have installed. That's a lower case "ell".
 
 This will produce a log in the terminal window of what AutoKey is doing.
 
