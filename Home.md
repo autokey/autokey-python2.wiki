@@ -10,7 +10,7 @@ This branch of AutoKey is no longer being developed.
 
 There is a new, improved version available here:
 
-**[autokey](https://github.com/autokey/autokey)**
+**[AutoKey](https://github.com/autokey/autokey)**
 
 This version has an active developers, a lot of bug fixes, and is based on Python 3 which has greatly improved support for multibyte character sets.
 
